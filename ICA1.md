@@ -22,9 +22,13 @@ In Class Assignment 1
 
 ![](https://github.com/VinuthnaGummadi/Web/blob/master/ICA1/Documentation/10.JPG)
 
+Website:
+
 ![](https://github.com/VinuthnaGummadi/Web/blob/master/ICA1/Documentation/11.JPG)
 
 ![](https://github.com/VinuthnaGummadi/Web/blob/master/ICA1/Documentation/12.JPG)
+
+Link redirection on click of image:
 
 ![](https://github.com/VinuthnaGummadi/Web/blob/master/ICA1/Documentation/13.JPG)
 
