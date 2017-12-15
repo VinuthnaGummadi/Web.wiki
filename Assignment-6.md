@@ -14,14 +14,16 @@ When you tell your name, "My name is Vinuthna", then it outputs below with voice
 
 ![](https://github.com/VinuthnaGummadi/Web/blob/master/Assignment6/documentation/3.png)
 
-When you ask What is your name, it outputs below with voice
-
 ![](https://github.com/VinuthnaGummadi/Web/blob/master/Assignment6/documentation/3.png)
 
-When you ask What is the time, it outputs below with voice
+When you ask What is your name, it outputs below with voice
 
 ![](https://github.com/VinuthnaGummadi/Web/blob/master/Assignment6/documentation/4.png)
 
-When you ask get all speech, it retrieves all the speech spoken from the SQLite Database which was stored at each question.
+When you ask What is the time, it outputs below with voice
 
 ![](https://github.com/VinuthnaGummadi/Web/blob/master/Assignment6/documentation/5.png)
+
+When you ask get all speech, it retrieves all the speech spoken from the SQLite Database which was stored at each question.
+
+![](https://github.com/VinuthnaGummadi/Web/blob/master/Assignment6/documentation/6.png)
